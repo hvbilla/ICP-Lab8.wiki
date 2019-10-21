@@ -1,10 +1,12 @@
-# LAB Report-8
-# JWT Token Generator
+                                                 # LAB Report-8
+                                              # JWT Token Generator
 
 ## Contributors
-**•	Sai Harshavardhan Maddula**
-**•	Raj Marri**
+1.  **Sai Harshavardhan Maddula**
+2.  **Raj Marri**
+
 ## Introduction:
+
 ### Login Page:
 We have generated to UI for the Login page of the JWT Token generator. We sign in using the user credentials details
 
