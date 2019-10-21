@@ -1,6 +1,5 @@
-                                                 # LAB Report-8
-                                              # JWT Token Generator
-
+                                                                                 
+# JWT Authorization
 ## Contributors
 1.  **Sai Harshavardhan Maddula**
 2.  **Raj Marri**
